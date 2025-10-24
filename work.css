@@ -1,0 +1,32 @@
+*{
+    margin: 0%;
+    background-color: beige;
+
+}
+p{
+    color: aqua;
+}
+.btn{
+    width: 200px;
+    margin-bottom: 10px;
+}
+button:hover{
+    background-color: blue;
+    color: black;
+    cursor: pointer;
+}
+.button2{
+    width: 200px;
+    color: brown;
+
+}
+.button2:active{
+    color: black;
+    background-color: green;
+}
+input:focus{
+    outline: 2px solid red;
+    border-radius: 20px;
+    color: blue;
+    border: none;
+}

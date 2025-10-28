@@ -1,0 +1,88 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+button:active{
+    background-color: brown;
+}
+button:hover{
+    background-color: burlywood;
+    cursor: pointer;
+}
+.profile-card{
+    background: rgb(235, 226, 226);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(233, 230, 230, 0.1);
+    padding: 30px;
+    max-width: 350px;
+    width: 100%;
+    text-align: center;
+}
+.profile-header{
+    margin-bottom: 20px;
+}
+.profile-image{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4cAf50;
+}
+.profile-name{
+    color: #333;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.profile-title{
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+.profile-bio{
+    margin-bottom: 25px;
+    line-height: 1.6;
+    color: #555;
+}
+.profile-stat{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 25px;
+    padding: 25px 0;
+    border-top: 1px solid#eee;
+    border-bottom: 1px solid#eee;
+}
+.stat{
+    display: flex;
+    flex-direction: column;
+}
+.stat-number{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #4cAf50;
+    margin-bottom: 5px;
+}
+.stat-label{
+    font-size: 0.9rem;
+    color: #666;
+}
+.contact-btn{
+    background-color: #4cAf50;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: bgc 0.3s;
+}
